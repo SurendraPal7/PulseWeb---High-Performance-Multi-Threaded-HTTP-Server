@@ -1,0 +1,100 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Build directories
+build/
+Build/
+cmake-build-*/
+dist/
+bin/
+obj/
+
+# Executable files
+server
+webserver
+main
+test
+*.bin
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+*.xcodeproj/
+*.xcworkspace/
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile.user
+
+# Dependency files
+*.depend
+*.d
+
+# Log files
+*.log
+logs/
+log/
+*.log.*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+temp/
+
+# OS-specific files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Runtime generated files
+*.pid
+*.lock
+
+# Environment variables
+.env
+.env.local
+
+# Package manager files
+node_modules/
+package-lock.json
+yarn.lock
+
+# Test artifacts
+test_pressure/webbench-1.5/webbench.o
+test_pressure/webbench-1.5/*.o
+
+# Debug files
+*.dSYM/
+*.su
+*.gch
+*.pch
+
+# Profiling files
+gmon.out
+callgrind.out.*
+perf.data
+perf.data.old
